@@ -19,7 +19,18 @@ request-headers = ["X-GitHub-Api-Version: 2022-11-28"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 [package.metadata.docs.rs]
-all-features = true
+features = [
+    "follow-redirect",
+    "retry",
+    "rustls",
+    "timeout",
+    "tracing",
+    "default-client",
+    "rustls-ring",
+    "jwt-rust-crypto",
+    "stream",
+    "rustls-webpki-tokio",
+]
 rustdoc-args = ["--cfg", "docsrs"]
 targets = ["x86_64-unknown-linux-gnu"]
 
